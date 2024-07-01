@@ -13,4 +13,4 @@ Ta razdelek predstavlja pet pogostih scenarijev uporabe rešitve na podlagi dolo
 - **Rezultat**:
     - Sistem izda opozorila, če je zaznana potencialno nevarna oseba v bližini vozila.
 
-(Ponovite podobne razdelke za dodatne scenarije.)
+(Ponovite podobne razdelke za dodatne scenarije.).
