@@ -1,4 +1,4 @@
-# Dokumentacija projekta - Umna inteligenca za zaznavanje ljudi
+# Dokumentacija projekta - Umetna inteligenca za zaznavanje ljudi
 
 ## 1. Specifikacije projekta 
 
