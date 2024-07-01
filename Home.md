@@ -1,1 +1,1 @@
-Welcome to the pazte_pesci wiki!
+Domaca stran
