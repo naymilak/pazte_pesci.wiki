@@ -11,9 +11,10 @@ Pred samo uporabo morate imeti namescen **Git** in **Python**. Za uporabo pripor
 ### Namestitev Visual Studio Code
 [All](https://code.visualstudio.com/download)
 ## Namestitev repozitorija
-1. Na racunalniku ustvarite nov direktorij z poljubnim imenom (npr. _'pazte_pesci'_).
-2. Ustvarjen direktorij odprite v Visual Studio Code.
-3. V Visual Studio Code odprite **terminal** (Ctrl + `).
-4. Repozitorij klonirajte z uporabo ukaza `git clone https://github.com/naymilak/pazte_pesci.git`
+1. Na racunalniku **ustvarite nov direktorij** z poljubnim imenom (npr. _'pazte_pesci'_).
+2. Ustvarjen **direktorij odprite v Visual Studio Code**.
+3. V Visual Studio Code odprite **terminal** ( Ctrl + ` ).
+4. Repozitorij klonirajte z uporabo ukaza
+`git clone https://github.com/naymilak/pazte_pesci.git`
 
 Uspesno ste namestili repozitorij!
