@@ -1,5 +1,5 @@
 Demo verzija projekta omogoca uporabo slik in videoposnetkov.\
-Ce zelite skripto zagnati nad sliko/ videoposnetkom, jih morate prvo dodati v repozitorij, in sicer v ze obstojec direktorij **./assets/demo/**.\********
+Ce zelite skripto zagnati nad sliko/ videoposnetkom, jih morate prvo dodati v repozitorij, in sicer v ze obstojec direktorij **./assets/demo/**.\
 Za **slike** je priporocen format .PNG.\
 Za **videoposnetke** je priporocen format .MP4.\
 
